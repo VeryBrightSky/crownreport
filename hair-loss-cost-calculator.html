@@ -51,6 +51,7 @@ nav.links .top{display:none}}
       <div class="dd">
         <a href="best-hair-loss-treatments.html">Best of 2026</a>
         <a href="happy-head-review.html">Happy Head Review</a>
+        <a href="is-happy-head-legit.html">Is It Legit?</a>
         <a href="happy-head-vs-keeps.html">vs Keeps</a>
         <a href="happy-head-vs-hims.html">vs Hims</a>
         <a href="happy-head-for-women.html">For Women</a>
@@ -125,7 +126,7 @@ nav.links .top{display:none}}
   <p>Prices are typical published rates as of December 2026 and change often; confirm current pricing on each brand's site. Read the full <a href="happy-head-review.html">Happy Head review</a> or take the <a href="hair-loss-quiz.html">60-second hair quiz</a> to find which route fits you.</p>
 
   <a class="btn aff" href="#">Check Happy Head's current pricing <span class="arr">→</span></a>
-  <span class="btn-note">Affiliate link · Rx products require dermatologist approval.</span>
+  <span class="btn-note">Happy Head affiliate link · same price either way · 6-month refund window on your latest month. Not for women who are or could become pregnant: finasteride and dutasteride can cause birth defects.</span>
 
   <details class="fp"><summary>Medical disclaimer</summary><div class="fpb">Estimates use typical subscription pricing and are for comparison only, not quotes. Not medical advice.</div></details>
 
@@ -189,9 +190,10 @@ function calc(){
     $("affline").innerHTML="";
     return;
   }
-  const tot=r.m*12*y, maxTot=Math.max(tot,gtot);
+  const cyc=key.indexOf("hh-")===0?14.2:12;
+  const tot=Math.round(r.m*cyc*y), maxTot=Math.max(tot,gtot);
   $("total").textContent=fmt(tot);
-  $("permonth").innerHTML="~$"+r.m+"/month · about $"+(r.m/30).toFixed(2)+"/day";
+  $("permonth").innerHTML="~$"+r.m+"/month · about $"+(r.m/30).toFixed(2)+"/day"+(key.indexOf("hh-")===0?" · Happy Head bills every 25-27 days, so a year holds 13-15 charges; totals use 14.2 (<a href='how-to-cancel-happy-head.html'>how the cycle works</a>)":"");
   $("selName").textContent=r.n; $("selCost").textContent=fmt(tot);
   $("selBar").style.width=(tot/maxTot*100)+"%";
   $("genBar").style.width=(gtot/maxTot*100)+"%";
