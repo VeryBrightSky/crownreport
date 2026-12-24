@@ -866,3 +866,5 @@ main img,main video,main table,main pre{max-width:100%}
 .stat-tbl .stat-n{font:700 .95rem 'IBM Plex Mono',monospace;color:var(--pine);white-space:nowrap}
 .stat-tbl .stat-s{font-size:.82rem;opacity:.75}
 @media(max-width:720px){.stat-tbl{font-size:.86rem}.stat-tbl td,.stat-tbl th{padding:9px 8px}}
+
+.vb-main{flex:1;min-width:0}
