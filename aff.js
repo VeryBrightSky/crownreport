@@ -262,7 +262,7 @@ if (window.CF_ANALYTICS_TOKEN) {
 
 // conversion layer: next-step box + mobile sticky quiz bar on article pages
 (function(){
-  const skip = /admin|hair-loss-quiz|hair-loss-cost-calculator|share-your-story|reader-results|articles|compare-photos|shed-checker|404/;
+  const skip = /admin|hair-loss-quiz|hair-loss-cost-calculator|share-your-story|reader-results|articles|compare-photos|shed-checker|404|happy-head-review|happy-head-vs|best-hair-loss-treatments|price-index|privacy|terms/;
   if (skip.test(location.pathname)) return;
   if (location.pathname === "/" || /index\.html$/.test(location.pathname)) return;
   const by = document.querySelector("main .byline");
@@ -291,7 +291,7 @@ if (window.CF_ANALYTICS_TOKEN) {
   addEventListener("scroll", () => {
     if (shown) return;
     const p = scrollY / (document.documentElement.scrollHeight - innerHeight);
-    if (p > 0.65) { bar.classList.add("on"); shown = true; }
+    if (p > 0.4) { bar.classList.add("on"); shown = true; }
   }, { passive: true });
 })();
 
@@ -376,7 +376,7 @@ if (window.CF_ANALYTICS_TOKEN) {
 
 // ===== CONVERSION + ENGAGEMENT LAYER =====
 (function(){
-  const isArticle = document.querySelector("main .byline") && !/admin|articles|reader-results|share-your-story|404/.test(location.pathname);
+  const isArticle = document.querySelector("main .byline") && !/admin|articles|reader-results|share-your-story|404|privacy|terms/.test(location.pathname);
 
   // 1) Reading progress ring already exists; add estimated read time to byline if absent
   if (isArticle) {
@@ -391,11 +391,11 @@ if (window.CF_ANALYTICS_TOKEN) {
   }
 
   // 2) "Keep reading" related-articles strip, auto-built from the nav (zero maintenance)
-  if (isArticle && !document.getElementById("keepReading")) {
+  if (isArticle && !/happy-head-review|happy-head-vs|best-hair-loss-treatments|price-index/.test(location.pathname) && !document.getElementById("keepReading")) {
     const here = location.pathname.split("/").pop();
     const links = [...document.querySelectorAll('nav.links .dd a')]
       .map(a => ({href: a.getAttribute("href"), text: a.textContent.trim()}))
-      .filter(x => x.href && x.href.endsWith(".html") && x.href !== here && !/^All articles/.test(x.text));
+      .filter(x => x.href && x.href.endsWith(".html") && x.href !== here && !/^All /.test(x.text));
     // pick 3 pseudo-randomly but stable per page
     let seed = here.split("").reduce((a,c)=>a+c.charCodeAt(0),0);
     const picks = [];

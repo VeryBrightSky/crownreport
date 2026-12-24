@@ -34,7 +34,7 @@ nav.links .top{display:none}}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://thecrownreport.com/"},{"@type":"ListItem","position":2,"name":"Hair Regrowth Timeline Simulator","item":"https://thecrownreport.com/hair-regrowth-timeline.html"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://thecrownreport.com/#organization", "name": "The Crown Report", "alternateName": "Crown Report", "url": "https://thecrownreport.com/", "logo": {"@type": "ImageObject", "@id": "https://thecrownreport.com/#logo", "url": "https://thecrownreport.com/apple-touch-icon.png", "width": 180, "height": 180, "caption": "The Crown Report"}, "image": {"@id": "https://thecrownreport.com/#logo"}, "description": "Independent hair loss treatment reviews with verified prices, label concentrations, and month-by-month timelines.", "foundingDate": "2026", "knowsAbout": ["Androgenetic alopecia", "Finasteride", "Dutasteride", "Minoxidil", "Dihydrotestosterone", "Hair loss treatment", "Telehealth dermatology"], "publishingPrinciples": "https://thecrownreport.com/about.html#how-we-test", "correctionsPolicy": "https://thecrownreport.com/about.html#corrections", "actionableFeedbackPolicy": "https://thecrownreport.com/about.html#corrections", "ethicsPolicy": "https://thecrownreport.com/about.html#independence", "contactPoint": {"@type": "ContactPoint", "contactType": "editorial", "url": "https://thecrownreport.com/share-your-story.html"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://thecrownreport.com/#website", "url": "https://thecrownreport.com/", "name": "The Crown Report", "description": "Hair loss, decoded by the numbers.", "publisher": {"@id": "https://thecrownreport.com/#organization"}, "inLanguage": "en-US", "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": "https://thecrownreport.com/articles.html?q={search_term_string}"}, "query-input": "required name=search_term_string"}}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalWebPage", "@id": "https://thecrownreport.com/hair-regrowth-timeline.html#medicalwebpage", "url": "https://thecrownreport.com/hair-regrowth-timeline.html", "name": "Hair Regrowth Timeline Tool", "description": "Interactive timeline: drag through months 0 to 12 and see what finasteride and minoxidil really do at each stage, including the shedding phase nobody warns about.", "publisher": {"@id": "https://thecrownreport.com/#organization"}, "lastReviewed": "2026-08-01", "audience": {"@type": "Patient"}, "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patient"}, "about": {"@type": "MedicalCondition", "name": "Androgenetic alopecia", "alternateName": "Male pattern hair loss"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalWebPage", "@id": "https://thecrownreport.com/hair-regrowth-timeline.html#medicalwebpage", "url": "https://thecrownreport.com/hair-regrowth-timeline.html", "name": "Hair Regrowth Timeline Tool", "description": "Interactive timeline: drag through months 0 to 12 and see what finasteride and minoxidil really do at each stage, including the shedding phase nobody warns about.", "publisher": {"@id": "https://thecrownreport.com/#organization"}, "lastReviewed": "2026-12-24", "audience": {"@type": "Patient"}, "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patient"}, "about": {"@type": "MedicalCondition", "name": "Androgenetic alopecia", "alternateName": "Male pattern hair loss"}}</script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "WebApplication", "@id": "https://thecrownreport.com/hair-regrowth-timeline.html#tool", "name": "The Regrowth Timeline Simulator", "url": "https://thecrownreport.com/hair-regrowth-timeline.html", "description": "Drag through months 0 to 12 and see what finasteride and minoxidil actually do at each stage, including the shed nobody warns you about.", "applicationCategory": "HealthApplication", "operatingSystem": "Any (browser based)", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@id": "https://thecrownreport.com/#organization"}}
 </script>
@@ -88,6 +88,7 @@ nav.links .top{display:none}}
   <p>The single most common reason people quit hair loss treatment is impatience, usually because nobody told them month 2 often looks <em>worse</em>. This simulator walks you through a realistic 12 month arc so you know what's normal before it happens.</p>
 
   <div class="tool">
+    <p style="margin:0 0 10px"><button class="btn" id="jumpShed" type="button">Currently shedding? Jump to month 2 <span class="arr">→</span></button></p>
     <label for="mo">Month <span class="range-val" id="moVal">0</span> since starting treatment</label>
     <input type="range" id="mo" min="0" max="12" step="1" value="0">
     <div class="tl-track"><div class="tl-fill" id="tlFill"></div></div>
@@ -96,6 +97,7 @@ nav.links .top{display:none}}
     <div class="density">
       <div class="bar-label"><span id="dLabel">Hair density vs baseline</span><span id="dPct">100%</span></div>
       <div class="bar"><i id="dBar" style="width:50%"></i></div>
+      <p class="fnote" style="margin:6px 0 0">Illustrative density curve, not a prediction. Typical response shape from clinical literature; your numbers will differ.</p>
     </div>
 
     <div class="phase" id="phase">
@@ -105,6 +107,8 @@ nav.links .top{display:none}}
       <p class="rtime" id="pReal" style="margin-top:10px"></p>
     </div>
   </div>
+
+  <p>This curve applies to thinning areas with living follicles. Skin bare for years will not respond, see the <a href="norwood-scale.html">Norwood guide</a> and the <a href="hair-transplant-vs-medication.html">transplant comparison</a>.</p>
 
   <h2>Why the dip is the point</h2>
   <p>That month-2 density drop in the simulator is real and it's called minoxidil shedding: the drug pushes resting follicles into a new growth cycle, so old hairs fall out first to make room. It feels like the treatment is failing. It's actually the treatment working. The people who make it past this window are the ones who see results; the people who quit here never do. Everything past month 3 in the tool is the payoff for holding through the dip.</p>
@@ -137,8 +141,6 @@ nav.links .top{display:none}}
       <a href="minoxidil-8-percent.html">8% vs 5% Minoxidil</a>
       <a href="happy-head-side-effects.html">Side Effects Guide</a>
       <a href="does-happy-head-work.html">Does Happy Head Work?</a>
-        <a href="happy-head-side-effects.html">Side Effects Guide</a>
-        <a href="does-happy-head-work.html">Does It Work?</a>
       <a href="price-index.html">Price Index</a></div>
     <div><b class="fh">Tools &amp; Site</b>
       
@@ -154,7 +156,7 @@ nav.links .top{display:none}}
       <a href="terms.html">Terms of Use</a></div>
   </div>
   <p class="fsmall">Affiliate disclosure: The Crown Report is reader-supported. When you buy through marked partner links we may earn a commission, at no extra cost to you. That support keeps the site independent and never affects our verdicts or scores. <a href="about.html">Read our editorial standards</a>.</p>
-  <p class="fsmall">Medical: content on this site is for information only and is not medical advice, diagnosis, or treatment. Consult a licensed healthcare provider before starting any hair loss treatment. Pricing verified July 2026 and subject to change.</p>
+  <p class="fsmall">Medical: content on this site is for information only and is not medical advice, diagnosis, or treatment. Consult a licensed healthcare provider before starting any hair loss treatment. Pricing verified December 2026 and subject to change.</p>
   <p class="fsmall">© 2026 The Crown Report</p>
 </div></footer>
 <script src="aff.js"></script>
@@ -163,14 +165,14 @@ const PH=[
  {t:"Day 0",h:"You start treatment",d:100,b:"Baseline. Your follicles are miniaturizing under DHT. The drugs start working immediately at the chemical level, you just can't see anything yet.",r:"What's real: nothing visible. Take your before photo today."},
  {t:"Month 1",h:"Quietly working",d:99,b:"DHT levels are dropping. Minoxidil is widening blood flow to the follicle. Still nothing in the mirror, and that's completely normal.",r:"What's real: no visible change. Do not judge anything yet."},
  {t:"Month 2",h:"The shed (don't panic)",d:92,b:"You may see MORE hair in the drain. This is minoxidil shedding, resting follicles being pushed into a new growth cycle, dropping old hairs to make room. It looks like failure. It's the opposite.",d2:true,r:"What's real: temporary shedding. This is the exact moment most quitters quit."},
- {t:"Month 3",h:"Bottom of the dip",d:95,b:"Shedding tapers off. The new hairs pushed out in month 2 are beginning to grow back finer, then thicker. The curve turns upward from here.",r:"What's real: stabilizing. Hold the line."},
- {t:"Month 4",h:"First real signs",d:102,b:"Baby hairs appear along the hairline and part. Fine, wispy, easy to miss unless you're comparing photos. Above baseline for the first time.",r:"What's real: subtle new growth. Photos will show it before your memory does."},
+ {t:"Month 3",h:"Climbing out of the dip",d:95,b:"Shedding tapers off. The new hairs pushed out in month 2 are beginning to grow back finer, then thicker. The curve turns upward from here.",r:"What's real: stabilizing. Hold the line."},
+ {t:"Months 4\u20135",h:"First real signs",d:102,b:"Baby hairs appear along the hairline and part. Fine, wispy, easy to miss unless you're comparing photos. Above baseline for the first time.",r:"What's real: subtle new growth. Photos will show it before your memory does."},
  {t:"Month 6",h:"The verdict window",d:112,b:"This is when treatment is fairly judged. Density is visibly up, shed hairs have regrown thicker, and the hairline looks less see-through. If it's working, you know by now.",r:"What's real: visible improvement. Compare against your day-0 photo."},
- {t:"Month 9",h:"Filling in",d:120,b:"New hairs mature and thicken. Coverage looks more even. Friends who haven't seen you in a while start to notice, even if they can't say why.",r:"What's real: meaningful density gains, holding."},
- {t:"Month 12",h:"The payoff",d:128,b:"Close to full results for most responders. This is roughly your new normal as long as you keep treating. Stop now and you'll lose it all within months, hair loss treatment is forever.",r:"What's real: full results. Consistency from here maintains it."}
+ {t:"Months 7\u20139",h:"Filling in",d:120,b:"New hairs mature and thicken. Coverage looks more even. Friends who haven't seen you in a while start to notice, even if they can't say why.",r:"What's real: meaningful density gains, holding."},
+ {t:"Months 10\u201312",h:"The payoff",d:128,b:"Close to full results for most responders by the end of this stretch. This is roughly your new normal as long as you keep treating. Stop now and you'll lose it all within months, hair loss treatment is forever.",r:"What's real: full results arriving. Consistency from here maintains it."}
 ];
-function forMonth(m){ // map 0-12 to phase
-  const idx = m<=0?0 : m===1?1 : m===2?2 : m===3?3 : m<=4?4 : m<=6?5 : m<=9?6 : 7;
+function forMonth(m){ // map 0-12 to phase; each bucket's tag names the range it covers
+  const idx = m<=0?0 : m===1?1 : m===2?2 : m===3?3 : m<=5?4 : m===6?5 : m<=9?6 : 7;
   return PH[idx];
 }
 const $=id=>document.getElementById(id);
@@ -184,7 +186,9 @@ function render(){
   const bar=$("dBar").parentElement;
   bar.classList.toggle("alt", !!p.d2); // amber during shed
 }
-$("mo").addEventListener("input",render); render();
+$("mo").addEventListener("input",render);
+$("jumpShed").addEventListener("click",()=>{$("mo").value=2;render();$("phase").scrollIntoView({behavior:"smooth",block:"nearest"});});
+render();
 </script>
 </body>
 </html>

@@ -57,7 +57,6 @@ async function handleSubmit(request, env) {
   const rlKey = "rl:" + ip;
   const count = parseInt((await env.STORIES.get(rlKey)) || "0", 10);
   if (count >= 5) return json({ ok: false, error: "Too many submissions. Try again in an hour." }, 429);
-  await env.STORIES.put(rlKey, String(count + 1), { expirationTtl: 3600 });
 
   let d;
   try { d = await request.json(); } catch { return json({ ok: false, error: "Bad request" }, 400); }
@@ -68,12 +67,15 @@ async function handleSubmit(request, env) {
   const story = (d.story || "").trim().slice(0, 6000);
   const email = (d.email || "").trim().slice(0, 120);
   let photo = "";
-  if (typeof d.photo === "string" && d.photo.startsWith("data:image/jpeg;base64,")) {
+  if (typeof d.photo === "string" && /^data:image\/jpeg;base64,[A-Za-z0-9+\/=]+$/.test(d.photo)) {
     if (d.photo.length > 500000) return json({ ok: false, error: "Photo too large. Please use a smaller image." }, 400);
     photo = d.photo;
   }
   if (!name || !treatment || !story || story.length < 80 || !d.consent)
     return json({ ok: false, error: "Please fill name, treatment, a story of at least 80 characters, and the consent box." }, 400);
+  // Count against the rate limit only once the submission is valid (KV requires a TTL per put,
+  // so the hour window slides from the last accepted submission, not from failed attempts).
+  await env.STORIES.put(rlKey, String(count + 1), { expirationTtl: 3600 });
   const id = "sub:" + Date.now() + "-" + Math.random().toString(36).slice(2, 8);
   await env.STORIES.put(id, JSON.stringify({ name, treatment, months, story, email, photo, status: "pending", ts: Date.now() }));
   return json({ ok: true });
@@ -88,7 +90,8 @@ export default {
 
       if (pathname === "/api/stories" && m === "GET") {
         const subs = await allSubs(env);
-        const pub = subs.filter(s => s.status === "approved").slice(0, 100)
+        // Cap at the 30 most recent: photos can be up to 500KB each, so 100 would make a huge response.
+        const pub = subs.filter(s => s.status === "approved").slice(0, 30)
           .map(({ name, treatment, months, story, photo, ts }) => ({ name, treatment, months, story, photo: photo || "", ts }));
         return json({ ok: true, stories: pub });
       }

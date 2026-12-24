@@ -27,7 +27,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://thecrownreport.com/#organization", "name": "The Crown Report", "alternateName": "Crown Report", "url": "https://thecrownreport.com/", "logo": {"@type": "ImageObject", "@id": "https://thecrownreport.com/#logo", "url": "https://thecrownreport.com/apple-touch-icon.png", "width": 180, "height": 180, "caption": "The Crown Report"}, "image": {"@id": "https://thecrownreport.com/#logo"}, "description": "Independent hair loss treatment reviews with verified prices, label concentrations, and month-by-month timelines.", "foundingDate": "2026", "knowsAbout": ["Androgenetic alopecia", "Finasteride", "Dutasteride", "Minoxidil", "Dihydrotestosterone", "Hair loss treatment", "Telehealth dermatology"], "publishingPrinciples": "https://thecrownreport.com/about.html#how-we-test", "correctionsPolicy": "https://thecrownreport.com/about.html#corrections", "actionableFeedbackPolicy": "https://thecrownreport.com/about.html#corrections", "ethicsPolicy": "https://thecrownreport.com/about.html#independence", "contactPoint": {"@type": "ContactPoint", "contactType": "editorial", "url": "https://thecrownreport.com/share-your-story.html"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://thecrownreport.com/#website", "url": "https://thecrownreport.com/", "name": "The Crown Report", "description": "Hair loss, decoded by the numbers.", "publisher": {"@id": "https://thecrownreport.com/#organization"}, "inLanguage": "en-US", "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": "https://thecrownreport.com/articles.html?q={search_term_string}"}, "query-input": "required name=search_term_string"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".qa", "h1"]}}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalWebPage", "@id": "https://thecrownreport.com/shed-checker.html#medicalwebpage", "url": "https://thecrownreport.com/shed-checker.html", "name": "The Shed Checker: Is My Hair Shedding Normal?", "description": "Free 4 question tool: is your shedding the normal minoxidil treatment shed or something to get checked? Instant read, runs in your browser, nothing stored.", "publisher": {"@id": "https://thecrownreport.com/#organization"}, "lastReviewed": "2026-08-01", "audience": {"@type": "Patient"}, "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patient"}, "about": {"@type": "MedicalCondition", "name": "Androgenetic alopecia", "alternateName": "Male pattern hair loss"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalWebPage", "@id": "https://thecrownreport.com/shed-checker.html#medicalwebpage", "url": "https://thecrownreport.com/shed-checker.html", "name": "The Shed Checker: Is My Hair Shedding Normal?", "description": "Free 4 question tool: is your shedding the normal minoxidil treatment shed or something to get checked? Instant read, runs in your browser, nothing stored.", "publisher": {"@id": "https://thecrownreport.com/#organization"}, "lastReviewed": "2026-12-24", "audience": {"@type": "Patient"}, "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patient"}, "about": {"@type": "MedicalCondition", "name": "Androgenetic alopecia", "alternateName": "Male pattern hair loss"}}</script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "WebApplication", "@id": "https://thecrownreport.com/shed-checker.html#tool", "name": "The Shed Checker", "url": "https://thecrownreport.com/shed-checker.html", "description": "Four questions tell you whether your shedding is the normal treatment shed or the kind worth a professional look.", "applicationCategory": "HealthApplication", "operatingSystem": "Any (browser based)", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@id": "https://thecrownreport.com/#organization"}}
 </script>
@@ -84,6 +84,11 @@
     <label for="q1">1. Are you currently using minoxidil, finasteride, or dutasteride?</label>
     <select id="q1"><option value="">Choose one</option><option value="new">Yes, started in the last 3 months</option><option value="long">Yes, for more than 3 months</option><option value="no">No treatment right now</option></select>
 
+    <div id="qwWrap" style="display:none">
+      <label for="qw">When did you start treatment?</label>
+      <select id="qw"><option value="">Choose one</option><option value="1">1 week ago</option><option value="2">2 weeks ago</option><option value="3">3 weeks ago</option><option value="4">4 weeks ago</option><option value="5">5 weeks ago</option><option value="6">6 weeks ago</option><option value="7">7 weeks ago</option><option value="8">8 weeks ago</option><option value="9">9 weeks ago</option><option value="10">10 weeks ago</option><option value="11">11 weeks ago</option><option value="12">12 weeks ago</option><option value="13">13 weeks ago</option><option value="14">14 weeks ago</option><option value="15">15 weeks ago</option><option value="16">16+ weeks ago</option></select>
+    </div>
+
     <label for="q2">2. How long has the heavier shedding lasted?</label>
     <select id="q2"><option value="">Choose one</option><option value="short">Under 8 weeks</option><option value="med">2 to 4 months</option><option value="long">More than 4 months</option></select>
 
@@ -100,30 +105,112 @@
   <h2>Why shedding happens on treatment</h2>
   <p>Minoxidil pushes resting follicles back into their growth cycle, and the old hairs sitting in those follicles get evicted first. That is the shed: a real increase in fallen hairs, usually starting in weeks 2 to 8 and settling by month 3 or 4. It looks exactly like the treatment failing, which is why so many people quit at the precise moment it starts working. The <a href="hair-regrowth-timeline.html">regrowth timeline</a> shows where it sits in the full 12 month arc.</p>
   <p>Not every shed is that shed. Patchy loss, a shed that will not end after month 4, or shedding paired with scalp symptoms or a recent illness points at other causes, from alopecia areata to telogen effluvium after stress, and those deserve a professional's eyes rather than a longer wait.</p>
+  <p>A number to anchor to: the usual baseline is 50 to 100 shed hairs a day. During a treatment shed, daily counts can run well above that for a few weeks and still be the normal shed. The count alone does not decide anything; the timing and the pattern do.</p>
+
+  <div class="cta-inline">
+    <p>On treatment and mid-shed? Don't change anything tonight.</p>
+    <p><a class="btn" href="compare-photos.html">Set a photo baseline and recheck in 4 weeks <span class="arr">→</span></a></p>
+  </div>
 
 <p class="cluster-back">Related: <a href="hair-falling-out-in-shower.html">what your shedding pattern means</a>, <a href="how-long-minoxidil-take-to-work.html">how long minoxidil takes</a>, <a href="what-is-dht.html">why hair miniaturises</a>, and <a href="hair-regrowth-timeline.html">the regrowth timeline</a>.</p>
 
   <details class="fp"><summary>Medical disclaimer</summary><div class="fpb">This tool provides general educational information based on typical patterns, not a diagnosis. It cannot examine your scalp. If your hair loss worries you, is patchy, or comes with other symptoms, see a licensed healthcare provider or dermatologist.</div></details>
 
 <script>
+(()=>{
+const v=id=>document.getElementById(id).value;
+const q1El=document.getElementById("q1"), qwWrap=document.getElementById("qwWrap");
+q1El.addEventListener("change",()=>{
+  qwWrap.style.display=(q1El.value==="new"||q1El.value==="long")?"block":"none";
+});
+
+// Shed window model: peak passes around weeks 5 to 8, settling around weeks 12 to 16.
+const PEAK_LO=5, PEAK_HI=8, SETTLE_LO=12, SETTLE_HI=16;
+
+function windowText(n){
+  let peak, settle;
+  if(n>=PEAK_HI){peak="the peak of the shed is most likely already behind you";}
+  else{peak="you're likely "+Math.max(1,PEAK_LO-n)+" to "+(PEAK_HI-n)+" weeks from the peak passing";}
+  if(n>=SETTLE_HI){settle="a shed still this heavy now is past the usual settling window, which is the point to confirm with a provider";}
+  else{settle="expected settling around week "+SETTLE_LO+" to "+SETTLE_HI+", so roughly "+Math.max(1,SETTLE_LO-n)+" to "+(SETTLE_HI-n)+" more weeks";}
+  return "Started ~"+n+" week"+(n===1?"":"s")+" ago: "+peak+"; "+settle+".";
+}
+
+function shedSVG(n){
+  const MAXW=20, x0=16, x1=304;
+  const X=w=>x0+(Math.min(w,MAXW)/MAXW)*(x1-x0);
+  const you=X(n), tx=Math.min(Math.max(you,52),268);
+  let ticks="";
+  [0,4,8,12,16,20].forEach(w=>{
+    ticks+='<line x1="'+X(w)+'" y1="48" x2="'+X(w)+'" y2="54" stroke="currentColor" stroke-width="1" opacity=".5"/>'
+      +'<text x="'+X(w)+'" y="68" text-anchor="middle" font-size="9" fill="currentColor" opacity=".7">wk '+w+'</text>';
+  });
+  return '<svg viewBox="0 0 320 72" role="img" aria-label="Shed timeline: you are at week '+n+'; the shed window runs roughly weeks 2 to 16" style="width:100%;height:auto;display:block;margin:6px 0">'
+    +'<rect x="'+X(2)+'" y="36" width="'+(X(12)-X(2))+'" height="12" rx="3" fill="#C9822F" opacity=".32"/>'
+    +'<rect x="'+X(12)+'" y="36" width="'+(X(16)-X(12))+'" height="12" rx="3" fill="#C9822F" opacity=".15"/>'
+    +'<text x="'+((X(2)+X(16))/2)+'" y="32" text-anchor="middle" font-size="9" fill="#C9822F">shed window · settles ~wk 12–16</text>'
+    +'<line x1="'+x0+'" y1="48" x2="'+x1+'" y2="48" stroke="currentColor" stroke-width="1.5" opacity=".65"/>'
+    +ticks
+    +'<line x1="'+you+'" y1="16" x2="'+you+'" y2="52" stroke="#1E5C42" stroke-width="2.5"/>'
+    +'<circle cx="'+you+'" cy="48" r="4" fill="#1E5C42"/>'
+    +'<text x="'+tx+'" y="12" text-anchor="middle" font-size="10" font-weight="700" fill="#1E5C42">YOU ARE HERE</text>'
+    +'</svg>';
+}
+
+function card(tag,head,body,n,tonight){
+  let h='<p class="kicker" style="margin:0 0 4px">'+tag+'</p>'
+    +'<h3 style="font-size:1.4rem;line-height:1.2;margin:0 0 10px">'+head+'</h3>';
+  if(n!=null){h+=shedSVG(n)+'<p style="margin:8px 0">'+windowText(n)+'</p>';}
+  h+='<p style="margin:8px 0">'+body+'</p>';
+  if(tonight){h+='<p style="margin:10px 0 0"><strong>Tonight:</strong> keep the normal dose. Don\u2019t double it, don\u2019t quit.</p>';}
+  h+='<p class="fnote" style="margin-top:10px">Save this card: screenshot it now and recheck against it in 4 weeks.</p>';
+  return h;
+}
+
 document.getElementById("shedGo").addEventListener("click",()=>{
-  const v=id=>document.getElementById(id).value;
   const out=document.getElementById("shedOut");
-  if(!v("q1")||!v("q2")||!v("q3")||!v("q4")){out.style.display="block";out.innerHTML="<p>Answer all four questions first.</p>";return;}
+  const q1=v("q1"),q2=v("q2"),q3=v("q3"),q4=v("q4");
+  if(!q1||!q2||!q3||!q4){out.style.display="block";out.innerHTML="<p>Answer all four questions first.</p>";return;}
+  const onTx=(q1==="new"||q1==="long");
+  if(onTx&&!v("qw")){out.style.display="block";out.innerHTML="<p>Add when you started treatment so the timeline can be placed.</p>";return;}
+  const n=onTx?parseInt(v("qw"),10):null;
   let h="";
-  if(v("q4")==="yes"){
+  if(q4==="yes"){
     h="<h3>Worth a professional look</h3><p>Shedding alongside scalp symptoms, illness, major stress, or a new medication has too many possible causes to wait out. A provider or dermatologist can usually identify it quickly, and most causes are very treatable.</p>";
-  } else if(v("q3")==="patch"){
+  } else if(q3==="patch"){
     h="<h3>See a dermatologist</h3><p>Patchy or clumped loss with visible bare spots does not match the normal treatment shed pattern. It can indicate conditions like alopecia areata that respond best to early treatment. Book the appointment.</p>";
-  } else if(v("q1")==="new" && v("q2")==="short" && v("q3")==="diffuse"){
-    h="<h3>This reads like the normal treatment shed</h3><p>New treatment, under 8 weeks of diffuse extra fall: that is the documented shedding phase, and it means resting follicles are cycling back to growth. The standard advice is to keep going; it typically settles by month 3 or 4. Track it with photos in matched lighting every 2 weeks. See the full arc in the <a href='hair-regrowth-timeline.html'>regrowth timeline</a>.</p>";
-  } else if(v("q2")==="long"){
-    h="<h3>Longer than the script says</h3><p>A shed past the 4 month mark is outside the normal treatment pattern. It does not automatically mean anything serious, but it is exactly the point where confirming with a provider beats waiting another month.</p>";
+  } else if(q1==="new"){
+    if(q2==="long"){
+      h=card("New treatment · shed predates it","Shed running longer than the treatment \u00b7 confirm it","You started in the last 3 months, but the heavier shedding has run more than 4 months, so it started before the treatment did. The treatment shed can't explain all of it. Nothing about that is an emergency, but it is exactly the case where confirming with a provider beats waiting another month.",n,false);
+    } else if(q3==="line"){
+      const end=n>=SETTLE_HI?"past the usual window":"expected end ~"+Math.max(1,SETTLE_LO-n)+" to "+(SETTLE_HI-n)+" weeks";
+      h=card("New treatment · crown pattern","Normal treatment shed \u00b7 "+end,"Shedding concentrated at the crown while on new minoxidil is common, that's where you apply it and where follicles are cycling. Track it with photos in matched lighting every 2 weeks; the full arc is in the <a href='hair-regrowth-timeline.html'>regrowth timeline</a>.",n,true);
+    } else if(q2==="med"){
+      h=card("New treatment · far edge of the window","Normal shed window, near its far edge","You're in the normal shed window but near its far edge, minoxidil shedding typically settles by month 3 to 4. If it's still this heavy at month 4, that's the point to confirm with a provider, not tonight.",n,true);
+    } else {
+      const end=n>=SETTLE_HI?"past the usual window":"expected end ~"+Math.max(1,SETTLE_LO-n)+" to "+(SETTLE_HI-n)+" weeks";
+      h=card("New treatment · textbook pattern","Normal treatment shed \u00b7 "+end,"New treatment, under 8 weeks of diffuse extra fall: that is the documented shedding phase, and it means resting follicles are cycling back to growth. It typically settles by month 3 or 4. Track it with photos in matched lighting every 2 weeks; see the full arc in the <a href='hair-regrowth-timeline.html'>regrowth timeline</a>.",n,true);
+    }
+  } else if(q1==="long"){
+    if(q2==="long"){
+      h="<h3>Longer than the script says</h3><p>You're on treatment and the shed has run past the 4 month mark, which is outside the normal startup pattern. It does not automatically mean anything serious, but it is exactly the point where confirming with a provider beats waiting another month. Don't stop the treatment on your own in the meantime.</p>";
+    } else if(q3==="line"){
+      h="<h3>Probably the underlying pattern, keep treating</h3><p>Gradual loss at the hairline or crown while on established treatment is usually the underlying androgenetic pattern still being worked on, not a crisis shed. Hold course and judge at month 6 with matched photos, not week to week.</p>";
+    } else {
+      h="<h3>Not the startup shed, worth watching</h3><p>You've been on treatment more than 3 months, so this diffuse shed isn't the classic startup shed, which lands in weeks 2 to 8. Look back 2 to 3 months for a trigger: illness, major stress, crash dieting, a new medication. Keep the treatment as is, set a photo baseline, and if the shed is still climbing in another month, confirm with a provider.</p>";
+    }
   } else {
-    h="<h3>Probably ordinary, keep watching</h3><p>Gradual thinning at the hairline or crown without other symptoms is the standard androgenetic pattern rather than a crisis shed. If you are treating it, hold course and judge at month 6 with photos. If you are not, our <a href='hair-loss-quiz.html'>60 second quiz</a> maps the options by budget.</p>";
+    if(q2==="long"){
+      h="<h3>Longer than a normal shed</h3><p>A diffuse shed past the 4 month mark deserves a look. It does not automatically mean anything serious, but it is exactly the point where confirming with a provider beats waiting another month.</p>";
+    } else if(q3==="line"){
+      h="<h3>Probably ordinary, keep watching</h3><p>Gradual thinning at the hairline or crown without other symptoms is the standard androgenetic pattern rather than a crisis shed. Acting early is what pays here; our <a href='hair-loss-quiz.html'>60 second quiz</a> maps the options by budget.</p>";
+    } else {
+      h="<h3>Probably a passing shed, keep watching</h3><p>An even, recent increase with no treatment, no patches, and no other symptoms most often traces to a trigger 2 to 3 months back: illness, high fever, major stress, crash dieting, or a medication change. Most of these resolve on their own once the trigger passes. Set a photo baseline now, recheck in 4 weeks, and see a provider if it runs past month 4 or anything becomes patchy.</p>";
+    }
   }
   out.style.display="block";out.innerHTML=h;out.scrollIntoView({behavior:"smooth",block:"nearest"});
 });
+})();
 </script>
 
 <p style="margin-top:26px"><a href="tools.html">← All six free tools</a></p>
@@ -143,8 +230,6 @@ document.getElementById("shedGo").addEventListener("click",()=>{
       <a href="minoxidil-8-percent.html">8% vs 5% Minoxidil</a>
       <a href="happy-head-side-effects.html">Side Effects Guide</a>
       <a href="does-happy-head-work.html">Does Happy Head Work?</a>
-        <a href="happy-head-side-effects.html">Side Effects Guide</a>
-        <a href="does-happy-head-work.html">Does It Work?</a>
       <a href="price-index.html">Price Index</a></div>
     <div><b class="fh">Tools &amp; Site</b>
       
@@ -160,7 +245,7 @@ document.getElementById("shedGo").addEventListener("click",()=>{
       <a href="terms.html">Terms of Use</a></div>
   </div>
   <p class="fsmall">Affiliate disclosure: The Crown Report is reader-supported. When you buy through marked partner links we may earn a commission, at no extra cost to you. That support keeps the site independent and never affects our verdicts or scores. <a href="about.html">Read our editorial standards</a>.</p>
-  <p class="fsmall">Medical: content on this site is for information only and is not medical advice, diagnosis, or treatment. Consult a licensed healthcare provider before starting any hair loss treatment. Pricing verified July 2026 and subject to change.</p>
+  <p class="fsmall">Medical: content on this site is for information only and is not medical advice, diagnosis, or treatment. Consult a licensed healthcare provider before starting any hair loss treatment. Pricing verified December 2026 and subject to change.</p>
   <p class="fsmall">© 2026 The Crown Report</p>
 </div></footer>
 <script src="aff.js"></script>

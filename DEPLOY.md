@@ -1,19 +1,15 @@
-# Deploying The Crown Report (with working submissions + admin)
+# Deploying The Crown Report
 
-1. **Cloudflare Pages**: dash.cloudflare.com → Workers & Pages → Create → Pages → Upload assets → drag this whole folder (functions/ included). Or connect a Git repo.
-2. **Create the database**: Workers & Pages → KV → Create namespace → name it anything (e.g. crown-stories).
-3. **Bind it**: your Pages project → Settings → Functions → KV namespace bindings → Add:
-   - Variable name: STORIES  (must be exactly this)
-   - Namespace: the one you created
-4. **Set the admin key**: Settings → Environment variables → Add:
-   - Name: ADMIN_KEY
-   - Value: a long random password (20+ chars, use a password manager). This is your admin login.
-5. Redeploy after adding bindings/vars.
-6. **Find & replace** YOURDOMAIN.com with your real domain in all files (canonicals, sitemap.xml, robots.txt).
-7. Admin panel: https://yourdomain.com/admin.html, sign in with ADMIN_KEY. Approve/reject/delete submissions; approved ones appear automatically on /reader-results.html.
-8. Affiliate link: paste your Katalys tracking link into the marked line at the top of aff.js.
+The site deploys as the Cloudflare Worker **crownreport1**, configured entirely by `wrangler.jsonc`:
+
+1. Connect this repo to the Worker (dash.cloudflare.com → Workers & Pages → crownreport1 → connected Git repo). Every push auto-builds and deploys via `wrangler.jsonc`; no manual upload.
+2. Static assets are served from the repo root (`assets.directory: "."` with the `ASSETS` binding). `.assetsignore` keeps non-site files (zips, markdown, config, `worker.js` source) out of the published assets.
+3. `worker.js` is the Worker entry. It handles all `/api/*` routes (`run_worker_first`): `/api/submit`, `/api/stories`, `/api/admin/list`, `/api/admin/update`, and adds security headers to asset responses.
+4. The KV namespace is bound as `STORIES` in `wrangler.jsonc` (holds submissions and rate-limit counters). No dashboard binding needed.
+5. Optional: set an `ADMIN_KEY` secret (20+ chars) as a backup admin login; the built-in hashed credentials in `worker.js` work with zero setup.
+6. Admin panel: `/admin.html`. Approve/reject/delete submissions; approved stories appear on `/reader-results.html` (capped to the 30 most recent).
 
 Notes:
-- The form and stories only work on the deployed site (Pages Functions don't run when opening files locally).
-- robots.txt hides admin.html from search; the ADMIN_KEY is what actually protects it, keep it long and private.
-- Free tier limits (KV: 1k writes/day, 100k reads/day) are far beyond what this needs.
+- The form and stories only work on the deployed site, not when opening files locally.
+- robots.txt hides admin.html from search; the login is what actually protects it.
+- Free tier KV limits (1k writes/day, 100k reads/day) are far beyond what this needs.

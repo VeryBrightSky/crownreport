@@ -36,7 +36,7 @@ nav.links .top{display:none}}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://thecrownreport.com/"},{"@type":"ListItem","position":2,"name":"Hair Loss Treatment Cost Calculator (2026)","item":"https://thecrownreport.com/hair-loss-cost-calculator.html"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://thecrownreport.com/#organization", "name": "The Crown Report", "alternateName": "Crown Report", "url": "https://thecrownreport.com/", "logo": {"@type": "ImageObject", "@id": "https://thecrownreport.com/#logo", "url": "https://thecrownreport.com/apple-touch-icon.png", "width": 180, "height": 180, "caption": "The Crown Report"}, "image": {"@id": "https://thecrownreport.com/#logo"}, "description": "Independent hair loss treatment reviews with verified prices, label concentrations, and month-by-month timelines.", "foundingDate": "2026", "knowsAbout": ["Androgenetic alopecia", "Finasteride", "Dutasteride", "Minoxidil", "Dihydrotestosterone", "Hair loss treatment", "Telehealth dermatology"], "publishingPrinciples": "https://thecrownreport.com/about.html#how-we-test", "correctionsPolicy": "https://thecrownreport.com/about.html#corrections", "actionableFeedbackPolicy": "https://thecrownreport.com/about.html#corrections", "ethicsPolicy": "https://thecrownreport.com/about.html#independence", "contactPoint": {"@type": "ContactPoint", "contactType": "editorial", "url": "https://thecrownreport.com/share-your-story.html"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://thecrownreport.com/#website", "url": "https://thecrownreport.com/", "name": "The Crown Report", "description": "Hair loss, decoded by the numbers.", "publisher": {"@id": "https://thecrownreport.com/#organization"}, "inLanguage": "en-US", "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": "https://thecrownreport.com/articles.html?q={search_term_string}"}, "query-input": "required name=search_term_string"}}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalWebPage", "@id": "https://thecrownreport.com/hair-loss-cost-calculator.html#medicalwebpage", "url": "https://thecrownreport.com/hair-loss-cost-calculator.html", "name": "Hair Loss Treatment Cost Calculator (2026): Compare 5-Year Costs", "description": "Free calculator comparing the true long-term cost of hair loss treatments: Happy Head, Keeps, Hims, and the generic pharmacy route, over 1-5 years.", "publisher": {"@id": "https://thecrownreport.com/#organization"}, "lastReviewed": "2026-08-01", "audience": {"@type": "Patient"}, "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patient"}, "about": {"@type": "MedicalCondition", "name": "Androgenetic alopecia", "alternateName": "Male pattern hair loss"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalWebPage", "@id": "https://thecrownreport.com/hair-loss-cost-calculator.html#medicalwebpage", "url": "https://thecrownreport.com/hair-loss-cost-calculator.html", "name": "Hair Loss Treatment Cost Calculator (2026): Compare 5-Year Costs", "description": "Free calculator comparing the true long-term cost of hair loss treatments: Happy Head, Keeps, Hims, and the generic pharmacy route, over 1-5 years.", "publisher": {"@id": "https://thecrownreport.com/#organization"}, "lastReviewed": "2026-12-24", "audience": {"@type": "Patient"}, "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patient"}, "about": {"@type": "MedicalCondition", "name": "Androgenetic alopecia", "alternateName": "Male pattern hair loss"}}</script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "WebApplication", "@id": "https://thecrownreport.com/hair-loss-cost-calculator.html#tool", "name": "The True Cost Calculator", "url": "https://thecrownreport.com/hair-loss-cost-calculator.html", "description": "Treatment is a years-long subscription. Compare what Happy Head, Keeps, Hims, and the DIY generic route really cost over one to five years.", "applicationCategory": "HealthApplication", "operatingSystem": "Any (browser based)", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@id": "https://thecrownreport.com/#organization"}}
 </script>
@@ -92,11 +92,12 @@ nav.links .top{display:none}}
     <label for="route">Treatment route</label>
     <select id="route">
       <option value="hh-topical" selected>Happy Head, custom topical (fin/dut + 8% minoxidil), ~$79/mo</option>
-      <option value="hh-capsule">Happy Head. SuperCapsule (dut + minox + D3), ~$71/mo</option>
+      <option value="hh-capsule">Happy Head, SuperCapsule (dut + minox + D3), ~$71/mo</option>
       <option value="hh-oral">Happy Head, oral finasteride, ~$24/mo</option>
       <option value="keeps">Keeps, oral finasteride + 5% minoxidil, ~$40/mo typical</option>
-      <option value="hims">Hims, hair plan, ~$15 to $60/mo (uses $35 midpoint)</option>
+      <option value="hims">Hims, hair plan, ~$15 to $60/mo (uses $35 typical)</option>
       <option value="generic">DIY generic, pharmacy finasteride + store minoxidil, ~$30/mo typical</option>
+      <option value="transplant">Hair transplant (one-time), US $12,000 to $25,000 typical; Turkey $3,000 to $9,000</option>
     </select>
 
     <label for="years">Time horizon: <span class="range-val" id="yearsVal">3 years</span></label>
@@ -115,12 +116,13 @@ nav.links .top{display:none}}
         <div class="bar alt"><i id="genBar" style="width:38%"></i></div>
       </div>
       <p id="verdictLine"></p>
+      <p id="affline" style="margin:8px 0 0"></p>
     </div>
   </div>
 
   <h2>How to read this</h2>
   <p>The gap between routes is real, but so is the reason people pay it. The DIY generic route is the proven floor: oral finasteride plus 5% minoxidil. Every dollar above that buys either <strong>convenience</strong> (Hims/Keeps handle the prescription and shipping), <strong>strength</strong> (Happy Head compounds 8% minoxidil and dutasteride, above anything OTC), or <strong>side-effect strategy</strong> (topical delivery to reduce systemic exposure). If you're paying premium prices for basic ingredients, this calculator will make that obvious. If you're paying for something the cheap route genuinely can't give you, it'll show you the cost of that choice honestly.</p>
-  <p>Prices are typical published rates as of July 2026 and change often; confirm current pricing on each brand's site. Read the full <a href="happy-head-review.html">Happy Head review</a> or take the <a href="hair-loss-quiz.html">60-second hair quiz</a> to find which route fits you.</p>
+  <p>Prices are typical published rates as of December 2026 and change often; confirm current pricing on each brand's site. Read the full <a href="happy-head-review.html">Happy Head review</a> or take the <a href="hair-loss-quiz.html">60-second hair quiz</a> to find which route fits you.</p>
 
   <a class="btn aff" href="#">Check Happy Head's current pricing <span class="arr">→</span></a>
   <span class="btn-note">Affiliate link · Rx products require dermatologist approval.</span>
@@ -145,8 +147,6 @@ nav.links .top{display:none}}
       <a href="minoxidil-8-percent.html">8% vs 5% Minoxidil</a>
       <a href="happy-head-side-effects.html">Side Effects Guide</a>
       <a href="does-happy-head-work.html">Does Happy Head Work?</a>
-        <a href="happy-head-side-effects.html">Side Effects Guide</a>
-        <a href="does-happy-head-work.html">Does It Work?</a>
       <a href="price-index.html">Price Index</a></div>
     <div><b class="fh">Tools &amp; Site</b>
       
@@ -162,24 +162,37 @@ nav.links .top{display:none}}
       <a href="terms.html">Terms of Use</a></div>
   </div>
   <p class="fsmall">Affiliate disclosure: The Crown Report is reader-supported. When you buy through marked partner links we may earn a commission, at no extra cost to you. That support keeps the site independent and never affects our verdicts or scores. <a href="about.html">Read our editorial standards</a>.</p>
-  <p class="fsmall">Medical: content on this site is for information only and is not medical advice, diagnosis, or treatment. Consult a licensed healthcare provider before starting any hair loss treatment. Pricing verified July 2026 and subject to change.</p>
+  <p class="fsmall">Medical: content on this site is for information only and is not medical advice, diagnosis, or treatment. Consult a licensed healthcare provider before starting any hair loss treatment. Pricing verified December 2026 and subject to change.</p>
   <p class="fsmall">© 2026 The Crown Report</p>
 </div></footer>
 <script src="aff.js"></script>
 <script>
 const PRICES={ "hh-topical":{n:"Happy Head topical",m:79}, "hh-capsule":{n:"Happy Head SuperCapsule",m:71},
   "hh-oral":{n:"Happy Head oral finasteride",m:24}, "keeps":{n:"Keeps (fin + minoxidil)",m:40},
-  "hims":{n:"Hims hair plan",m:35}, "generic":{n:"DIY generic route",m:30} };
+  "hims":{n:"Hims hair plan",m:35}, "generic":{n:"DIY generic route",m:30},
+  "transplant":{n:"Hair transplant (one-time)",once:true,lo:12000,hi:25000} };
 const $=id=>document.getElementById(id);
 function fmt(x){return "$"+x.toLocaleString()}
 function calc(){
-  const r=PRICES[$("route").value], y=+$("years").value, gen=PRICES.generic;
-  const tot=r.m*12*y, gtot=gen.m*12*y, maxTot=Math.max(tot,gtot);
+  const key=$("route").value, r=PRICES[key], y=+$("years").value, gen=PRICES.generic;
+  const gtot=gen.m*12*y;
   $("yearsVal").textContent=y+(y>1?" years":" year");
+  $("genCost").textContent=fmt(gtot);
+  if(r.once){
+    const mid=(r.lo+r.hi)/2, maxTot=Math.max(mid,gtot);
+    $("total").textContent=fmt(r.lo)+" - "+fmt(r.hi);
+    $("permonth").innerHTML="One-time cost (US typical), not a subscription · Turkey packages run $3,000 to $9,000 all-in · plus medication (~$25 to $35/mo generic) to protect the hair you keep";
+    $("selName").textContent=r.n; $("selCost").textContent=fmt(r.lo)+" - "+fmt(r.hi)+" once";
+    $("selBar").style.width=(Math.min(mid,maxTot)/maxTot*100)+"%";
+    $("genBar").style.width=(gtot/maxTot*100)+"%";
+    $("verdictLine").innerHTML="A US FUE transplant typically runs $2 to $6 per graft across 3,000 to 5,000 grafts for a Norwood 4-6 pattern. It's a one-time cost shown next to the "+y+"-year subscription total above, not multiplied by months, and most clinics still recommend staying on medication afterward.";
+    $("affline").innerHTML="";
+    return;
+  }
+  const tot=r.m*12*y, maxTot=Math.max(tot,gtot);
   $("total").textContent=fmt(tot);
   $("permonth").innerHTML="~$"+r.m+"/month · about $"+(r.m/30).toFixed(2)+"/day";
   $("selName").textContent=r.n; $("selCost").textContent=fmt(tot);
-  $("genCost").textContent=fmt(gtot);
   $("selBar").style.width=(tot/maxTot*100)+"%";
   $("genBar").style.width=(gtot/maxTot*100)+"%";
   const diff=tot-gtot;
@@ -187,6 +200,7 @@ function calc(){
     ? "That's <strong>"+fmt(diff)+" more</strong> than the DIY generic route over "+y+" year"+(y>1?"s":"")+", worth it only if you specifically need stronger compounds, topical delivery, or dermatologist oversight."
     : diff<0 ? "That's <strong>"+fmt(-diff)+" less</strong> than the typical DIY route, a genuinely budget option."
     : "Same cost as the DIY generic baseline.";
+  $("affline").innerHTML = key.indexOf("hh-")===0 ? '<a class="aff" href="#">Confirm this price at Happy Head →</a>' : "";
 }
 $("route").addEventListener("change",calc); $("years").addEventListener("input",calc); calc();
 </script>
