@@ -30,7 +30,7 @@ header{position:sticky;top:0;z-index:40;background:var(--paper);background:color
 .logo{font:800 1.12rem/1 "Bricolage Grotesque",sans-serif;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
 .logo span{color:var(--pine)}
 .menu-btn{display:none;background:none;border:1px solid var(--line-2);border-radius:8px;
-  width:40px;height:36px;cursor:pointer;position:relative}
+  width:44px;height:44px;cursor:pointer;position:relative}
 .menu-btn i,.menu-btn i::before,.menu-btn i::after{content:"";position:absolute;left:10px;right:10px;
   height:2px;background:var(--ink);border-radius:2px;transition:transform .2s,opacity .2s}
 .menu-btn i{top:17px}.menu-btn i::before{top:-6px;left:0;right:0}.menu-btn i::after{top:6px;left:0;right:0}
@@ -425,7 +425,7 @@ header.scrolled .nav{padding:9px 0}
 .orb.a{width:340px;height:340px;left:6%;top:8%;background:radial-gradient(circle,color-mix(in srgb,var(--pine) 55%,transparent),transparent 70%);animation:drift 14s ease-in-out infinite alternate}
 .orb.b{width:300px;height:300px;right:4%;top:30%;background:radial-gradient(circle,color-mix(in srgb,var(--amber) 50%,transparent),transparent 70%);animation:drift 18s ease-in-out infinite alternate-reverse}
 @keyframes drift{from{transform:translate(0,0)}to{transform:translate(24px,-30px)}}
-@media (prefers-reduced-motion:reduce){.orb{animation:none}}
+@media (prefers-reduced-motion:reduce){.orb.a,.orb.b{animation:none}}
 @media (prefers-color-scheme:dark){.orbs{opacity:.28}}
 
 /* kinetic hero words (spans added by JS) */
@@ -663,7 +663,7 @@ header.hide{transform:translateY(-100%)}
 @media (prefers-reduced-motion:reduce){header{transition:box-shadow .25s ease}header.hide{transform:none}}
 
 /* funding note dissolved into byline: present, quiet, pre-click */
-.fnote{color:var(--muted);opacity:.85;font-size:.95em;white-space:nowrap}
+.fnote{color:var(--muted);font-size:.95em;white-space:nowrap}
 @media (max-width:520px){.fnote{white-space:normal}}
 .fnote a{color:var(--muted);text-decoration:underline dotted;text-underline-offset:2px}
 .fnote a:hover{color:var(--pine)}
@@ -701,12 +701,12 @@ header.hide{transform:translateY(-100%)}
 
 /* sticky quiz bar */
 #quizbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:flex;align-items:center;gap:12px;
-  background:var(--pine);color:#F8F5ED;border-radius:16px;padding:12px 16px;box-shadow:0 12px 36px rgba(15,30,22,.35);
+  background:#1D5A40;color:#F8F5ED;border-radius:16px;padding:12px 16px;box-shadow:0 12px 36px rgba(15,30,22,.35);
   transform:translateY(120%);transition:transform .45s cubic-bezier(.2,.9,.3,1)}
 #quizbar.on{transform:none}
 #quizbar span{font:600 .85rem "Public Sans",sans-serif;flex:1;line-height:1.35}
-#quizbar a{font:800 .85rem "Public Sans",sans-serif;color:var(--pine);background:#F8F5ED;border-radius:99px;padding:9px 15px;text-decoration:none;white-space:nowrap}
-#quizbar button{background:none;border:0;color:#F8F5ED;opacity:.7;font-size:1rem;cursor:pointer;padding:4px}
+#quizbar a{font:800 .85rem "Public Sans",sans-serif;color:#1D5A40;background:#F8F5ED;border-radius:99px;padding:9px 15px;text-decoration:none;white-space:nowrap;min-height:40px;display:inline-flex;align-items:center}
+#quizbar button{background:none;border:0;color:#F8F5ED;opacity:.85;font-size:1rem;cursor:pointer;padding:12px;min-width:44px;min-height:44px}
 @media(min-width:821px){#quizbar{left:auto;right:24px;max-width:430px}}
 @media print{#quizbar{display:none}}
 
@@ -775,7 +775,7 @@ header.hide{transform:translateY(-100%)}
 /* This Week section */
 .thisweek{border:1px solid var(--line);border-radius:var(--r);background:var(--card);padding:20px;margin:1.4rem 0 0;box-shadow:var(--sh)}
 .tw-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 14px}
-.tw-badge{font:800 .68rem "IBM Plex Mono",monospace;letter-spacing:.1em;background:var(--pine);color:#F8F5ED;border-radius:99px;padding:5px 12px}
+.tw-badge{font:800 .68rem "IBM Plex Mono",monospace;letter-spacing:.1em;background:#1D5A40;color:#F8F5ED;border-radius:99px;padding:5px 12px}
 .tw-date{font:500 .72rem "IBM Plex Mono",monospace;color:var(--muted);letter-spacing:.04em}
 .thisweek .grid{margin:0}
 
@@ -825,7 +825,7 @@ main img,main video,main table,main pre{max-width:100%}
 .keep-reading a span{color:var(--amber-ink);margin-left:4px}
 /* toast */
 .toast{position:fixed;left:50%;bottom:88px;transform:translate(-50%,14px);z-index:80;
-  background:var(--pine);color:#F8F5ED;border-radius:99px;padding:10px 20px;
+  background:#1D5A40;color:#F8F5ED;border-radius:99px;padding:10px 20px;
   font:700 .85rem "Public Sans",sans-serif;box-shadow:0 10px 30px rgba(15,30,22,.35);
   opacity:0;transition:opacity .3s ease,transform .3s ease;pointer-events:none}
 .toast.on{opacity:1;transform:translate(-50%,0)}
@@ -853,7 +853,7 @@ main img,main video,main table,main pre{max-width:100%}
 .cb-row{display:flex;align-items:center;gap:8px;margin-top:8px;flex-wrap:wrap}
 .cb-l{flex:0 0 92px;font:700 .64rem 'IBM Plex Mono',monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--pine);opacity:.8}
 .cb-c{flex:1 1 220px;min-width:0;overflow-x:auto;white-space:nowrap;font:500 .78rem 'IBM Plex Mono',monospace;background:rgba(255,255,255,.6);border-radius:8px;padding:7px 10px;color:var(--ink)}
-.cb-b{flex:0 0 auto;font:700 .68rem 'IBM Plex Mono',monospace;letter-spacing:.05em;text-transform:uppercase;color:#fff;background:var(--pine);border:0;border-radius:99px;padding:7px 14px;cursor:pointer;transition:opacity .2s}
+.cb-b{flex:0 0 auto;min-height:40px;font:700 .68rem 'IBM Plex Mono',monospace;letter-spacing:.05em;text-transform:uppercase;color:#fff;background:var(--pine);border:0;border-radius:99px;padding:7px 14px;cursor:pointer;transition:opacity .2s}
 .cb-b:hover{opacity:.85}
 .cb-b.done{background:var(--amber-ink,#1E5C42)}
 @media(max-width:560px){.cb-l{flex:0 0 100%}}
@@ -868,3 +868,5 @@ main img,main video,main table,main pre{max-width:100%}
 @media(max-width:720px){.stat-tbl{font-size:.86rem}.stat-tbl td,.stat-tbl th{padding:9px 8px}}
 
 .vb-main{flex:1;min-width:0}
+
+@media (prefers-color-scheme:dark){.cb-b{color:#10231A}.cb-c{background:rgba(0,0,0,.35)}}

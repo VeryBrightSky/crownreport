@@ -101,9 +101,9 @@ nav.links .top{display:none}}
       <p class="fnote" style="margin:6px 0 0">Illustrative density curve, not a prediction. Typical response shape from clinical literature; your numbers will differ.</p>
     </div>
 
-    <div class="phase" id="phase">
+    <div class="phase" id="phase" aria-live="polite">
       <p class="kicker" id="pTag">Day 0</p>
-      <h3 id="pTitle">You start treatment</h3>
+      <h2 id="pTitle" style="font-size:1.17rem;margin:0 0 6px">You start treatment</h2>
       <p id="pBody" style="margin:0"></p>
       <p class="rtime" id="pReal" style="margin-top:10px"></p>
     </div>
@@ -116,7 +116,8 @@ nav.links .top{display:none}}
 
   <div class="note"><strong>The rule that matters:</strong> judge treatment at 6 months, not before, and take month-0 and month-6 photos in the same light. Memory is a terrible measuring tool for something this gradual.</div>
 
-  <h2>Mid-shed right now? Change nothing until month 4; swapping formulas mid-shed restarts the cycle. Past the shed and want to shorten the climb?</h2>
+  <h2>Past the shed and want to shorten the climb?</h2>
+  <p><strong>Mid-shed right now?</strong> Change nothing until month 4; swapping formulas mid-shed restarts the cycle.</p>
   <p>You can't skip the biology, but stronger formulas can move the curve. Dutasteride tends to show thickening slightly earlier than finasteride, and higher-concentration minoxidil pushes more follicles into growth (the trade-offs are in our <a href="dutasteride-vs-finasteride.html">dutasteride vs finasteride</a> and <a href="minoxidil-8-percent.html">8% minoxidil</a> guides). The strongest legal combinations come compounded from specialists like <a href="happy-head-review.html">Happy Head</a>. Not sure which tier you need? The <a href="hair-loss-quiz.html">60-second quiz</a> sorts it.</p>
 
   <a class="btn aff" href="#">See Happy Head's strongest formulas <span class="arr">→</span></a>
@@ -126,7 +127,7 @@ nav.links .top{display:none}}
   <details class="fp"><summary>Medical disclaimer</summary><div class="fpb">Not medical advice. Consult a licensed provider before starting treatment.</div></details>
 
 <p style="margin-top:26px"><a href="tools.html">← All six free tools</a></p>
-<div class="citebox" id="citebox"><b class="cb-h">Free to use, free to share</b><p>This tool is free and always will be. Link to it from a forum post, a comment, or your own site.</p><div class="cb-row"><span class="cb-l">Direct link</span><code class="cb-c">https://thecrownreport.com/hair-regrowth-timeline.html</code><button type="button" class="cb-b" data-copy="https://thecrownreport.com/hair-regrowth-timeline.html">Copy</button></div><div class="cb-row"><span class="cb-l">Credit line</span><code class="cb-c">&lt;a href="https://thecrownreport.com/hair-regrowth-timeline.html"&gt;The Regrowth Timeline Simulator&lt;/a&gt; by The Crown Report</code><button type="button" class="cb-b" data-copy='<a href="https://thecrownreport.com/hair-regrowth-timeline.html">The Regrowth Timeline Simulator</a> by The Crown Report'>Copy</button></div></div>
+<div class="citebox" id="citebox"><b class="cb-h">Free to use, free to share</b><p>This tool is free and always will be. Link to it from a forum post, a comment, or your own site.</p><div class="cb-row"><span class="cb-l">Direct link</span><code class="cb-c" tabindex="0">https://thecrownreport.com/hair-regrowth-timeline.html</code><button type="button" class="cb-b" data-copy="https://thecrownreport.com/hair-regrowth-timeline.html">Copy</button></div><div class="cb-row"><span class="cb-l">Credit line</span><code class="cb-c" tabindex="0">&lt;a href="https://thecrownreport.com/hair-regrowth-timeline.html"&gt;The Regrowth Timeline Simulator&lt;/a&gt; by The Crown Report</code><button type="button" class="cb-b" data-copy='<a href="https://thecrownreport.com/hair-regrowth-timeline.html">The Regrowth Timeline Simulator</a> by The Crown Report'>Copy</button></div></div>
 </main>
 <footer><div class="wrap">
   <p class="flogo">The Crown<span>Report</span><em>Hair loss, decoded. Numbers first.</em></p>
@@ -188,7 +189,7 @@ function render(){
   bar.classList.toggle("alt", !!p.d2); // amber during shed
 }
 $("mo").addEventListener("input",render);
-$("jumpShed").addEventListener("click",()=>{$("mo").value=2;render();$("phase").scrollIntoView({behavior:"smooth",block:"nearest"});});
+$("jumpShed").addEventListener("click",()=>{$("mo").value=2;render();$("phase").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"nearest"});});
 render();
 </script>
 </body>

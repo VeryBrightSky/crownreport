@@ -92,7 +92,7 @@ nav.links .top{display:none}}
   <div class="tool" id="quiz">
     <div class="qbox" data-q="who">
       <p class="qstep">Question 1 of up to 6</p>
-      <h3 class="q">Who is this for?</h3>
+      <h2 class="q">Who is this for?</h2>
       <div class="opts">
         <button data-v="man">A man</button>
         <button data-v="woman">A woman</button>
@@ -101,7 +101,7 @@ nav.links .top{display:none}}
     </div>
     <div class="qbox hidden" data-q="pattern">
       <p class="qstep"></p>
-      <h3 class="q">Where are you noticing loss?</h3>
+      <h2 class="q">Where are you noticing loss?</h2>
       <div class="opts">
         <button data-v="hairline">Hairline / temples receding</button>
         <button data-v="crown">Thinning at the crown</button>
@@ -112,7 +112,7 @@ nav.links .top{display:none}}
     </div>
     <div class="qbox hidden" data-q="extent">
       <p class="qstep"></p>
-      <h3 class="q">Is the thinning area mostly bare skin that's been bare for years, or thinning but still covered?</h3>
+      <h2 class="q">Is the thinning area mostly bare skin that's been bare for years, or thinning but still covered?</h2>
       <div class="opts">
         <button data-v="bare">Mostly bare skin, bare for years</button>
         <button data-v="covered">Thinning, but still covered with hair</button>
@@ -120,7 +120,7 @@ nav.links .top{display:none}}
     </div>
     <div class="qbox hidden" data-q="duration">
       <p class="qstep"></p>
-      <h3 class="q">How long has it been noticeable?</h3>
+      <h2 class="q">How long has it been noticeable?</h2>
       <div class="opts">
         <button data-v="lt1">Under a year</button>
         <button data-v="1to3">1 to 3 years</button>
@@ -129,7 +129,7 @@ nav.links .top{display:none}}
     </div>
     <div class="qbox hidden" data-q="tried">
       <p class="qstep"></p>
-      <h3 class="q">Have you tried treatment before?</h3>
+      <h2 class="q">Have you tried treatment before?</h2>
       <div class="opts">
         <button data-v="none">Nothing yet</button>
         <button data-v="otc">OTC minoxidil (Rogaine-type)</button>
@@ -138,7 +138,7 @@ nav.links .top{display:none}}
     </div>
     <div class="qbox hidden" data-q="pill">
       <p class="qstep"></p>
-      <h3 class="q">How do you feel about a daily hormone-affecting pill?</h3>
+      <h2 class="q">How do you feel about a daily hormone-affecting pill?</h2>
       <p style="font-size:.85rem;color:var(--muted);margin:4px 0 10px">The most proven treatment is a daily pill (finasteride) that lowers the hormone shrinking your follicles. Topical and no-pill routes exist, that's what this sorts.</p>
       <div class="opts">
         <button data-v="fine">Fine with it</button>
@@ -148,7 +148,7 @@ nav.links .top{display:none}}
     </div>
     <div class="qbox hidden" data-q="budget">
       <p class="qstep"></p>
-      <h3 class="q">Monthly budget for treatment?</h3>
+      <h2 class="q">Monthly budget for treatment?</h2>
       <div class="opts">
         <button data-v="low">Under $30</button>
         <button data-v="mid">$30 to $70</button>
@@ -156,7 +156,7 @@ nav.links .top{display:none}}
       </div>
     </div>
 
-    <div class="hidden" id="quizResult">
+    <div class="hidden" id="quizResult" role="status" aria-live="polite">
       <p class="qstep">Your result</p>
       <div class="result">
         <div class="big" id="resTitle"></div>
@@ -176,7 +176,7 @@ nav.links .top{display:none}}
   <details class="fp"><summary>Medical disclaimer</summary><div class="fpb">This quiz is an educational tool, not a diagnosis. Hair loss has many causes, including some that need medical evaluation (thyroid issues, nutrient deficiency, autoimmune conditions). See a licensed provider for a proper assessment, especially for sudden or patchy loss. If you are pregnant, nursing, or could become pregnant, do not take or handle finasteride, dutasteride, or spironolactone: they can cause birth defects.</div></details>
 
 <p style="margin-top:26px"><a href="tools.html">← All six free tools</a></p>
-<div class="citebox" id="citebox"><b class="cb-h">Free to use, free to share</b><p>This tool is free and always will be. Link to it from a forum post, a comment, or your own site.</p><div class="cb-row"><span class="cb-l">Direct link</span><code class="cb-c">https://thecrownreport.com/hair-loss-quiz.html</code><button type="button" class="cb-b" data-copy="https://thecrownreport.com/hair-loss-quiz.html">Copy</button></div><div class="cb-row"><span class="cb-l">Credit line</span><code class="cb-c">&lt;a href="https://thecrownreport.com/hair-loss-quiz.html"&gt;The 60-Second Hair Quiz&lt;/a&gt; by The Crown Report</code><button type="button" class="cb-b" data-copy='<a href="https://thecrownreport.com/hair-loss-quiz.html">The 60-Second Hair Quiz</a> by The Crown Report'>Copy</button></div></div>
+<div class="citebox" id="citebox"><b class="cb-h">Free to use, free to share</b><p>This tool is free and always will be. Link to it from a forum post, a comment, or your own site.</p><div class="cb-row"><span class="cb-l">Direct link</span><code class="cb-c" tabindex="0">https://thecrownreport.com/hair-loss-quiz.html</code><button type="button" class="cb-b" data-copy="https://thecrownreport.com/hair-loss-quiz.html">Copy</button></div><div class="cb-row"><span class="cb-l">Credit line</span><code class="cb-c" tabindex="0">&lt;a href="https://thecrownreport.com/hair-loss-quiz.html"&gt;The 60-Second Hair Quiz&lt;/a&gt; by The Crown Report</code><button type="button" class="cb-b" data-copy='<a href="https://thecrownreport.com/hair-loss-quiz.html">The 60-Second Hair Quiz</a> by The Crown Report'>Copy</button></div></div>
 </main>
 
 <footer><div class="wrap">
@@ -381,6 +381,7 @@ function showQ(i){
   box.querySelector(".qstep").textContent=(i===0)?"Question 1 of up to 6":"Question "+(i+1)+" of "+flow.length;
   delete box.dataset.done;
   box.classList.remove("hidden");
+  var fb=box.querySelector(".opts button"); if(fb&&i>0) fb.focus();
 }
 document.querySelectorAll(".qbox .opts button").forEach(function(b){
   b.addEventListener("click",function(){
