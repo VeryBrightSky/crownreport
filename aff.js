@@ -6,7 +6,7 @@
    instead of a dead or misleading link.
    ============================================================ */
 window.AFF_URL = "https://track.revoffers.com/aff_c?offer_id=1389&aff_id=13097";
-window.CF_ANALYTICS_TOKEN = "f2c93b0545e54942b1dc906fe4c972bb"; // Katalys / Happy Head tracking link (live July 2026)
+window.CF_ANALYTICS_TOKEN = "f2c93b0545e54942b1dc906fe4c972bb"; // Katalys / Happy Head tracking link (live)
 
 (function () {
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -262,7 +262,7 @@ if (window.CF_ANALYTICS_TOKEN) {
 
 // conversion layer: next-step box + mobile sticky quiz bar on article pages
 (function(){
-  const skip = /admin|hair-loss-quiz|hair-loss-cost-calculator|share-your-story|reader-results|articles|compare-photos|shed-checker|404|happy-head-review|happy-head-vs|best-hair-loss-treatments|price-index|privacy|terms/;
+  const skip = /admin|hair-loss-quiz|hair-loss-cost-calculator|share-your-story|reader-results|articles|compare-photos|shed-checker|404|happy-head-review|happy-head-vs|best-hair-loss-treatments|price-index|privacy|terms|hair-falling-out-in-shower|how-long-minoxidil|hair-regrowth-timeline/;
   if (skip.test(location.pathname)) return;
   if (location.pathname === "/" || /index\.html$/.test(location.pathname)) return;
   const by = document.querySelector("main .byline");

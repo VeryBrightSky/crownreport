@@ -36,7 +36,7 @@ nav.links .top{display:none}}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://thecrownreport.com/"},{"@type":"ListItem","position":2,"name":"Hair Loss Quiz","item":"https://thecrownreport.com/hair-loss-quiz.html"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://thecrownreport.com/#organization", "name": "The Crown Report", "alternateName": "Crown Report", "url": "https://thecrownreport.com/", "logo": {"@type": "ImageObject", "@id": "https://thecrownreport.com/#logo", "url": "https://thecrownreport.com/apple-touch-icon.png", "width": 180, "height": 180, "caption": "The Crown Report"}, "image": {"@id": "https://thecrownreport.com/#logo"}, "description": "Independent hair loss treatment reviews with verified prices, label concentrations, and month-by-month timelines.", "foundingDate": "2026", "knowsAbout": ["Androgenetic alopecia", "Finasteride", "Dutasteride", "Minoxidil", "Dihydrotestosterone", "Hair loss treatment", "Telehealth dermatology"], "publishingPrinciples": "https://thecrownreport.com/about.html#how-we-test", "correctionsPolicy": "https://thecrownreport.com/about.html#corrections", "actionableFeedbackPolicy": "https://thecrownreport.com/about.html#corrections", "ethicsPolicy": "https://thecrownreport.com/about.html#independence", "contactPoint": {"@type": "ContactPoint", "contactType": "editorial", "url": "https://thecrownreport.com/share-your-story.html"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://thecrownreport.com/#website", "url": "https://thecrownreport.com/", "name": "The Crown Report", "description": "Hair loss, decoded by the numbers.", "publisher": {"@id": "https://thecrownreport.com/#organization"}, "inLanguage": "en-US", "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": "https://thecrownreport.com/articles.html?q={search_term_string}"}, "query-input": "required name=search_term_string"}}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalWebPage", "@id": "https://thecrownreport.com/hair-loss-quiz.html#medicalwebpage", "url": "https://thecrownreport.com/hair-loss-quiz.html", "name": "Hair Loss Quiz: Find Your Treatment Path in 60 Seconds (2026)", "description": "Free quiz, up to 6 questions: figure out who the treatment is for, your stage, and which route fits. DIY generics, Keeps, Hims, or Happy Head's custom topicals.", "publisher": {"@id": "https://thecrownreport.com/#organization"}, "lastReviewed": "2026-12-24", "audience": {"@type": "Patient"}, "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patient"}, "about": {"@type": "MedicalCondition", "name": "Androgenetic alopecia", "alternateName": "Male pattern hair loss"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalWebPage", "@id": "https://thecrownreport.com/hair-loss-quiz.html#medicalwebpage", "url": "https://thecrownreport.com/hair-loss-quiz.html", "name": "Hair Loss Quiz: Find Your Treatment Path in 60 Seconds (2026)", "description": "Free quiz, up to 6 questions: figure out who the treatment is for, your stage, and which route fits. DIY generics, Keeps, Hims, or Happy Head's custom topicals.", "publisher": {"@id": "https://thecrownreport.com/#organization"}, "lastReviewed": "2026-12-24", "audience": {"@type": "Patient"}, "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patient"}, "about": {"@type": "MedicalCondition", "name": "Androgenetic alopecia", "alternateName": "Pattern hair loss"}}</script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "WebApplication", "@id": "https://thecrownreport.com/hair-loss-quiz.html#tool", "name": "The 60-Second Hair Quiz", "url": "https://thecrownreport.com/hair-loss-quiz.html", "description": "Answer up to six questions on who the treatment is for, stage, budget, and pill tolerance and get routed to the treatment tier that fits. No email, runs entirely in your browser.", "applicationCategory": "HealthApplication", "operatingSystem": "Any (browser based)", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@id": "https://thecrownreport.com/#organization"}}
 </script>
@@ -237,7 +237,7 @@ function route(A){
     R.title="Your match: minoxidil first, plus a proper work-up";
     R.badges=["5% minoxidil","dermatologist visit","spironolactone via prescriber"];
     R.body=(A.pattern==="part"?"A widening part with an intact hairline is the classic female pattern. ":"")
-      +"Start with 5% minoxidil (foam or liquid), the best-proven over-the-counter option for women at roughly $10 to $25/mo, and book a dermatologist visit to rule out thyroid, iron, and hormonal causes, which drive a large share of female hair loss. "
+      +"Start with 5% minoxidil (foam or liquid), the best-proven over-the-counter option for women at roughly $10 to $15/mo, and book a dermatologist visit to rule out thyroid, iron, and hormonal causes, which drive a large share of female hair loss. "
       +(A.duration==="lt1"?"Loss this recent makes that work-up matter even more: sudden shedding often has a treatable trigger. ":"")
       +"If a prescriber confirms female pattern loss, spironolactone is the usual prescription add-on. If pregnancy is possible, tell your prescriber: spironolactone and minoxidil are not used in pregnancy.";
     R.cta="Read the women's guide →"; R.href="happy-head-for-women.html";
@@ -271,14 +271,14 @@ function route(A){
     } else if(budget==="mid"){
       R.title="Your match: topical-first on a mid budget";
       R.badges=["topical finasteride + minoxidil","standard strength","$22 to $59/mo"];
-      R.body="You want finasteride without the daily pill, and the $30 to $70 bracket covers the standard-strength topical route: topical finasteride + minoxidil combos from mainstream telehealth run roughly $30 to $50/mo (Hims-style pricing), and Happy Head's entry formulas span $22 to $59/mo in the same bracket. Upgrade to compounded 8% strength later only if results stall."+diffuseNote;
+      R.body="You want finasteride without the daily pill, and the $30 to $70 bracket covers the standard-strength topical route: topical finasteride + minoxidil combos from mainstream telehealth run roughly $30 to $50/mo (Hims-style pricing), and Happy Head's entry oral formulas start at ~$24/mo; its topicals begin at ~$71 in the same bracket. Upgrade to compounded 8% strength later only if results stall."+diffuseNote;
       R.cta="Read the topical finasteride guide →"; R.href="topical-finasteride-guide.html";
       R.note="Free guide on this site.";
       R.gate=GATE;
     } else {
       R.title="Your match: minoxidil first, under $30";
-      R.badges=["5% minoxidil","no pill","~$10 to $25/mo"];
-      R.body="No pill and under $30/mo points to generic 5% minoxidil, the proven over-the-counter starting point at roughly $10 to $25 a month. When the budget opens past $30, standard topical finasteride + minoxidil combos (from $22 to $50/mo) are the next step; the guide covers when that upgrade is worth it."+diffuseNote;
+      R.badges=["5% minoxidil","no pill","~$10 to $15/mo"];
+      R.body="No pill and under $30/mo points to generic 5% minoxidil, the proven over-the-counter starting point at roughly $10 to $15 a month. When the budget opens past $30, standard topical finasteride + minoxidil combos (roughly $30 to $50/mo) are the next step; the guide covers when that upgrade is worth it."+diffuseNote;
       R.cta="Read the topical finasteride guide →"; R.href="topical-finasteride-guide.html";
       R.note="Free guide on this site.";
       R.gate=GATE;
@@ -298,8 +298,8 @@ function route(A){
       R.secondary={cls:"btn ghost",text:"Read our full scored review →",href:"happy-head-review.html"};
     } else {
       R.title="Your match: the dutasteride step-up";
-      R.badges=["oral dutasteride","telehealth Rx","~$15 to $30/mo"];
-      R.body="Finasteride alone hasn't done enough, so the usual next rung that still fits your budget is generic oral dutasteride, off-label for hair but widely prescribed, which blocks more DHT, at roughly $15 to $30/mo through telehealth or a discount pharmacy card. If your budget later clears $70/mo, compounded topicals are the other escalation path."+diffuseNote;
+      R.badges=["oral dutasteride","telehealth Rx","~$10 to $25/mo"];
+      R.body="Finasteride alone hasn't done enough, so the usual next rung that still fits your budget is generic oral dutasteride, off-label for hair but widely prescribed, which blocks more DHT, at roughly $10 to $25/mo through your own doctor or a discount pharmacy card. If your budget later clears $70/mo, compounded topicals are the other escalation path."+diffuseNote;
       R.cta="Read dutasteride vs finasteride →"; R.href="dutasteride-vs-finasteride.html";
       R.note="Free guide on this site.";
       R.gate=GATE;
@@ -309,8 +309,8 @@ function route(A){
 
   if(budget==="low"){
     R.title="Your match: the proven DIY basics";
-    R.badges=["oral finasteride","5% minoxidil","~$15 to $25/mo"];
-    R.body="You're fine with a pill and watching cost, so the FDA-approved fundamentals are the smart play: generic oral finasteride plus 5% minoxidil from whichever pharmacy or telehealth service is cheapest for you, roughly $15 to $25/mo combined. Boring, proven, sustainable. Reassess in 12 months."+diffuseNote;
+    R.badges=["oral finasteride","5% minoxidil","~$25 to $35/mo"];
+    R.body="You're fine with a pill and watching cost, so the FDA-approved fundamentals are the smart play: generic oral finasteride plus 5% minoxidil from whichever pharmacy or telehealth service is cheapest for you, roughly $25 to $35/mo combined. Boring, proven, sustainable. Reassess in 12 months."+diffuseNote;
     R.cta="Compare the budget routes →"; R.href="happy-head-vs-keeps.html";
     R.note="Our Happy Head vs Keeps comparison covers the value picks.";
     R.gate=GATE;
@@ -378,13 +378,16 @@ document.querySelectorAll(".qbox").forEach(function(b){QS[b.dataset.q]=b;});
 function showQ(i){
   var box=QS[flow[i]];
   box.querySelector(".qstep").textContent=(i===0)?"Question 1 of up to 6":"Question "+(i+1)+" of "+flow.length;
+  delete box.dataset.done;
   box.classList.remove("hidden");
 }
 document.querySelectorAll(".qbox .opts button").forEach(function(b){
   b.addEventListener("click",function(){
     var box=b.closest(".qbox"), q=box.dataset.q;
+    if(box.classList.contains("hidden")||box.dataset.done)return; box.dataset.done="1";
     A[q]=b.dataset.v;
     if(q==="who") flow=flowFor(b.dataset.v);
+    if(q==="extent"&&b.dataset.v==="bare") flow=["who","pattern","extent"]; // bare-for-years: result is already decided, skip pill/budget
     box.querySelectorAll("button").forEach(function(x){x.classList.remove("sel");});
     b.classList.add("sel");
     setTimeout(function(){
@@ -397,6 +400,7 @@ document.querySelectorAll(".qbox .opts button").forEach(function(b){
 });
 document.getElementById("retake").addEventListener("click",function(){
   idx=0; flow=["who"]; for(var k in A) delete A[k];
+  document.querySelectorAll(".qbox").forEach(function(x){delete x.dataset.done;});
   document.getElementById("quizResult").classList.add("hidden");
   Object.keys(QS).forEach(function(k){
     QS[k].classList.add("hidden");

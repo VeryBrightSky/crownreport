@@ -27,7 +27,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://thecrownreport.com/#organization", "name": "The Crown Report", "alternateName": "Crown Report", "url": "https://thecrownreport.com/", "logo": {"@type": "ImageObject", "@id": "https://thecrownreport.com/#logo", "url": "https://thecrownreport.com/apple-touch-icon.png", "width": 180, "height": 180, "caption": "The Crown Report"}, "image": {"@id": "https://thecrownreport.com/#logo"}, "description": "Independent hair loss treatment reviews with verified prices, label concentrations, and month-by-month timelines.", "foundingDate": "2026", "knowsAbout": ["Androgenetic alopecia", "Finasteride", "Dutasteride", "Minoxidil", "Dihydrotestosterone", "Hair loss treatment", "Telehealth dermatology"], "publishingPrinciples": "https://thecrownreport.com/about.html#how-we-test", "correctionsPolicy": "https://thecrownreport.com/about.html#corrections", "actionableFeedbackPolicy": "https://thecrownreport.com/about.html#corrections", "ethicsPolicy": "https://thecrownreport.com/about.html#independence", "contactPoint": {"@type": "ContactPoint", "contactType": "editorial", "url": "https://thecrownreport.com/share-your-story.html"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://thecrownreport.com/#website", "url": "https://thecrownreport.com/", "name": "The Crown Report", "description": "Hair loss, decoded by the numbers.", "publisher": {"@id": "https://thecrownreport.com/#organization"}, "inLanguage": "en-US", "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": "https://thecrownreport.com/articles.html?q={search_term_string}"}, "query-input": "required name=search_term_string"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".qa", "h1"]}}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalWebPage", "@id": "https://thecrownreport.com/shed-checker.html#medicalwebpage", "url": "https://thecrownreport.com/shed-checker.html", "name": "The Shed Checker: Is My Hair Shedding Normal?", "description": "Free 4 question tool: is your shedding the normal minoxidil treatment shed or something to get checked? Instant read, runs in your browser, nothing stored.", "publisher": {"@id": "https://thecrownreport.com/#organization"}, "lastReviewed": "2026-12-24", "audience": {"@type": "Patient"}, "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patient"}, "about": {"@type": "MedicalCondition", "name": "Androgenetic alopecia", "alternateName": "Male pattern hair loss"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalWebPage", "@id": "https://thecrownreport.com/shed-checker.html#medicalwebpage", "url": "https://thecrownreport.com/shed-checker.html", "name": "The Shed Checker: Is My Hair Shedding Normal?", "description": "Free 4 question tool: is your shedding the normal minoxidil treatment shed or something to get checked? Instant read, runs in your browser, nothing stored.", "publisher": {"@id": "https://thecrownreport.com/#organization"}, "lastReviewed": "2026-12-24", "audience": {"@type": "Patient"}, "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patient"}, "about": {"@type": "MedicalCondition", "name": "Androgenetic alopecia", "alternateName": "Pattern hair loss"}}</script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "WebApplication", "@id": "https://thecrownreport.com/shed-checker.html#tool", "name": "The Shed Checker", "url": "https://thecrownreport.com/shed-checker.html", "description": "Four questions tell you whether your shedding is the normal treatment shed or the kind worth a professional look.", "applicationCategory": "HealthApplication", "operatingSystem": "Any (browser based)", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@id": "https://thecrownreport.com/#organization"}}
 </script>
@@ -36,7 +36,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <div id="progress"></div>
 <header><div class="wrap nav">
-  <a class="logo" href="index.html"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17 L5 7 L9.5 12 L12 5 L14.5 12 L19 7 L21 17 Z" fill="none" stroke="#1E5C42" stroke-width="2" stroke-linejoin="round"/><path d="M5 20 h14" stroke="#C9822F" stroke-width="2.4" stroke-linecap="round"/></svg>The Crown<span>Report</span></a>
+  <a class="logo" href="index.html"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17 L5 7 L9.5 12 L12 5 L14.5 12 L19 7 L21 17 Z" fill="none" stroke="var(--pine,#1E5C42)" stroke-width="2" stroke-linejoin="round"/><path d="M5 20 h14" stroke="var(--amber,#C9822F)" stroke-width="2.4" stroke-linecap="round"/></svg>The Crown<span>Report</span></a>
   <nav class="links" id="menu">
     <div><button class="top" type="button">Reviews</button>
       <div class="dd">
@@ -121,7 +121,7 @@
 const v=id=>document.getElementById(id).value;
 const q1El=document.getElementById("q1"), qwWrap=document.getElementById("qwWrap");
 q1El.addEventListener("change",()=>{
-  qwWrap.style.display=(q1El.value==="new"||q1El.value==="long")?"block":"none";
+  qwWrap.style.display=(q1El.value==="new")?"block":"none";
 });
 
 // Shed window model: peak passes around weeks 5 to 8, settling around weeks 12 to 16.
@@ -146,14 +146,14 @@ function shedSVG(n){
       +'<text x="'+X(w)+'" y="68" text-anchor="middle" font-size="9" fill="currentColor" opacity=".7">wk '+w+'</text>';
   });
   return '<svg viewBox="0 0 320 72" role="img" aria-label="Shed timeline: you are at week '+n+'; the shed window runs roughly weeks 2 to 16" style="width:100%;height:auto;display:block;margin:6px 0">'
-    +'<rect x="'+X(2)+'" y="36" width="'+(X(12)-X(2))+'" height="12" rx="3" fill="#C9822F" opacity=".32"/>'
-    +'<rect x="'+X(12)+'" y="36" width="'+(X(16)-X(12))+'" height="12" rx="3" fill="#C9822F" opacity=".15"/>'
-    +'<text x="'+((X(2)+X(16))/2)+'" y="32" text-anchor="middle" font-size="9" fill="#C9822F">shed window · settles ~wk 12–16</text>'
+    +'<rect x="'+X(2)+'" y="36" width="'+(X(12)-X(2))+'" height="12" rx="3" fill="var(--amber,#C9822F)" opacity=".32"/>'
+    +'<rect x="'+X(12)+'" y="36" width="'+(X(16)-X(12))+'" height="12" rx="3" fill="var(--amber,#C9822F)" opacity=".15"/>'
+    +'<text x="'+((X(2)+X(16))/2)+'" y="32" text-anchor="middle" font-size="9" fill="var(--amber,#C9822F)">shed window · settles ~wk 12–16</text>'
     +'<line x1="'+x0+'" y1="48" x2="'+x1+'" y2="48" stroke="currentColor" stroke-width="1.5" opacity=".65"/>'
     +ticks
-    +'<line x1="'+you+'" y1="16" x2="'+you+'" y2="52" stroke="#1E5C42" stroke-width="2.5"/>'
-    +'<circle cx="'+you+'" cy="48" r="4" fill="#1E5C42"/>'
-    +'<text x="'+tx+'" y="12" text-anchor="middle" font-size="10" font-weight="700" fill="#1E5C42">YOU ARE HERE</text>'
+    +'<line x1="'+you+'" y1="16" x2="'+you+'" y2="52" stroke="var(--pine,#1E5C42)" stroke-width="2.5"/>'
+    +'<circle cx="'+you+'" cy="48" r="4" fill="var(--pine,#1E5C42)"/>'
+    +'<text x="'+tx+'" y="12" text-anchor="middle" font-size="10" font-weight="700" fill="var(--pine,#1E5C42)">YOU ARE HERE</text>'
     +'</svg>';
 }
 
@@ -171,9 +171,9 @@ document.getElementById("shedGo").addEventListener("click",()=>{
   const out=document.getElementById("shedOut");
   const q1=v("q1"),q2=v("q2"),q3=v("q3"),q4=v("q4");
   if(!q1||!q2||!q3||!q4){out.style.display="block";out.innerHTML="<p>Answer all four questions first.</p>";return;}
-  const onTx=(q1==="new"||q1==="long");
+  const onTx=(q1==="new");
   if(onTx&&!v("qw")){out.style.display="block";out.innerHTML="<p>Add when you started treatment so the timeline can be placed.</p>";return;}
-  const n=onTx?parseInt(v("qw"),10):null;
+  const n=onTx?parseInt(v("qw"),10):null; // week only used for new-treatment timelines
   let h="";
   if(q4==="yes"){
     h="<h3>Worth a professional look</h3><p>Shedding alongside scalp symptoms, illness, major stress, or a new medication has too many possible causes to wait out. A provider or dermatologist can usually identify it quickly, and most causes are very treatable.</p>";
@@ -183,13 +183,15 @@ document.getElementById("shedGo").addEventListener("click",()=>{
     if(q2==="long"){
       h=card("New treatment · shed predates it","Shed running longer than the treatment \u00b7 confirm it","You started in the last 3 months, but the heavier shedding has run more than 4 months, so it started before the treatment did. The treatment shed can't explain all of it. Nothing about that is an emergency, but it is exactly the case where confirming with a provider beats waiting another month.",n,false);
     } else if(q3==="line"){
-      const end=n>=SETTLE_HI?"past the usual window":"expected end ~"+Math.max(1,SETTLE_LO-n)+" to "+(SETTLE_HI-n)+" weeks";
-      h=card("New treatment · crown pattern","Normal treatment shed \u00b7 "+end,"Shedding concentrated at the crown while on new minoxidil is common, that's where you apply it and where follicles are cycling. Track it with photos in matched lighting every 2 weeks; the full arc is in the <a href='hair-regrowth-timeline.html'>regrowth timeline</a>.",n,true);
+      const late=n>=SETTLE_HI;
+      const end=late?"confirm it":(Math.max(1,SETTLE_LO-n)===(SETTLE_HI-n)?"expected end ~1 more week":"expected end ~"+Math.max(1,SETTLE_LO-n)+" to "+(SETTLE_HI-n)+" weeks");
+      h=card("New treatment · crown pattern",(late?"Shed has outrun the usual window":"Normal treatment shed")+" \u00b7 "+end,(late?"At "+n+"+ weeks this has run past the usual settling window. Don't quit on your own, but book the provider visit to confirm. ":"")+"Shedding concentrated at the crown while on new minoxidil is common, that's where you apply it and where follicles are cycling. Track it with photos in matched lighting every 2 weeks; the full arc is in the <a href='hair-regrowth-timeline.html'>regrowth timeline</a>.",n,true);
     } else if(q2==="med"){
       h=card("New treatment · far edge of the window","Normal shed window, near its far edge","You're in the normal shed window but near its far edge, minoxidil shedding typically settles by month 3 to 4. If it's still this heavy at month 4, that's the point to confirm with a provider, not tonight.",n,true);
     } else {
-      const end=n>=SETTLE_HI?"past the usual window":"expected end ~"+Math.max(1,SETTLE_LO-n)+" to "+(SETTLE_HI-n)+" weeks";
-      h=card("New treatment · textbook pattern","Normal treatment shed \u00b7 "+end,"New treatment, under 8 weeks of diffuse extra fall: that is the documented shedding phase, and it means resting follicles are cycling back to growth. It typically settles by month 3 or 4. Track it with photos in matched lighting every 2 weeks; see the full arc in the <a href='hair-regrowth-timeline.html'>regrowth timeline</a>.",n,true);
+      const late=n>=SETTLE_HI;
+      const end=late?"confirm it":(Math.max(1,SETTLE_LO-n)===(SETTLE_HI-n)?"expected end ~1 more week":"expected end ~"+Math.max(1,SETTLE_LO-n)+" to "+(SETTLE_HI-n)+" weeks");
+      h=card("New treatment · textbook pattern",(late?"Shed has outrun the usual window":"Normal treatment shed")+" \u00b7 "+end,(late?"At "+n+"+ weeks this has run past the usual settling window. Don't quit on your own, but book the provider visit to confirm. ":"")+"New treatment, under 8 weeks of diffuse extra fall: that is the documented shedding phase (the \"dread shed,\" as Reddit calls it), and it means resting follicles are cycling back to growth. It typically settles by month 3 or 4. Track it with photos in matched lighting every 2 weeks; see the full arc in the <a href='hair-regrowth-timeline.html'>regrowth timeline</a>.",n,true);
     }
   } else if(q1==="long"){
     if(q2==="long"){

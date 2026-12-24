@@ -282,7 +282,7 @@ nav.links div.open .dd{opacity:1;visibility:visible;transform:none}
 nav.links div.open .top{color:var(--ink);background:var(--sage)}
 /* sticky fallback for no-:has browsers */
 body.has-sticky main{padding-bottom:5.2rem}
-@media (min-width:721px){body.has-sticky main{padding-bottom:0}}
+
 
 /* ===== v9: buttons + a11y + print ===== */
 .btn{box-shadow:0 1px 2px rgba(31,42,36,.12);position:relative}
